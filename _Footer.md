@@ -1,3 +1,8 @@
+Required Components for each room for this NodeMCU home automation
+1. NodeMCU    
+2. 4-channel 5V SPDT Relay Module
+3. Switches or Push Buttons
+
 Required Components for the NodeMCU control Relay Module PCB:
 1. Relays 5v (SPDT)  (4 no)
 2. BC547 Transistors (4 no)
@@ -22,3 +27,4 @@ Required Components for the NodeMCU control Relay Module PCB:
 
 So, now you can just ask Google Assistant, "Hey Google, turn off lights", or "Alexa, turn on light". that's it.
 
+https://youtu.be/gpB4600keWA
